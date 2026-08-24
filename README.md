@@ -61,6 +61,10 @@ The project is deliberately scoped to match the tools and workflows used in a re
 
 ## Architecture
 
+> **Note:**   
+> `hapag_lloyd_revenue_data.xlsx` is generated locally by running `python generate_data.py`.  
+> The Python script is the primary data artifact — the Excel file is its output.
+
 ```
 ┌─────────────────────────────────────────────────────────────┐
 │                    generate_data.py                         │
@@ -272,7 +276,7 @@ Output: `hapag_lloyd_revenue_data.xlsx` with 4 sheets and ~1,272 revenue rows.
 
 ---
 
-## Why this project
+## Core Competencies
 
 This project was built to demonstrate the core competencies required in a **Revenue Management working student role** at a global container shipping company:
 
